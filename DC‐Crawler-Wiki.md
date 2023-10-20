@@ -8,7 +8,8 @@
 
 [url/content 크롤링 로그]
 
-- crawler_type : 크롤러의 종류. ex) url_crawler
+- crawler_type : 크롤러의 종류
+> ex) url_crawler
 - community : 커뮤니티 이름. ex) dcinside
 - gall_id : 갤러리의 id. url에 "id="라고 나오는 부분의 값이다  ex) jusik
 - gall_name : 갤러리 이름. ex) 실전주식투자
