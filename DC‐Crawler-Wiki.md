@@ -6,8 +6,6 @@
 
 목적 : 크롤링 로그를 저장하여, 크롤러의 성능을 파악하고 오류를 추적한다
 
-[url/content 크롤링 로그]
-
 - crawler_type : 크롤러의 종류
 > ex) url_crawler
 - community : 커뮤니티 이름
