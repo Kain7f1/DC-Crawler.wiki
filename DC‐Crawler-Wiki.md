@@ -6,8 +6,7 @@
 
 목적 : 크롤링 로그를 저장하여, 크롤러의 성능을 파악하고 오류를 추적한다
 
-- crawler_type : 크롤러의 종류
-> ex) url_crawler
+- crawler_type : 크롤러의 종류 > ex) url_crawler
 - community : 커뮤니티 이름
 > ex) dcinside
 - gall_id : 갤러리의 id. url에 "id="라고 나오는 부분의 값이다  
