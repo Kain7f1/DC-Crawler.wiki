@@ -23,3 +23,9 @@
 - error_count : 에러 발생한 횟수 - ex) 0
 
 ## 4. 에러 로그
+
+목적 : 어떤 오류가 어디서 발생하였는지 추적/파악한다
+
+- crawler_type : 크롤러의 종류 - ex) url_crawler
+- error_location : 에러가 발생한 지점 - ex) step2_댓글크롤링
+- error_message : 에러메세지 - ex) AttributeError: 'NoneType' object has no attribute 'some_attribute'  
