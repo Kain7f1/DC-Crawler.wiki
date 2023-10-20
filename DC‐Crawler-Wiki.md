@@ -5,10 +5,30 @@
 - community : 커뮤니티 이름 - ex) dcinside
 - gall_id : 갤러리의 id. url에 "id="라고 나오는 부분의 값이다 - ex) jusik
 - search_keyword : 검색어 - ex) 기아
-- content_num
+- number : 글 번호 - ex) 4577705
+- date : 글 생성 날짜 - ex) 2023-10-20
+- time : 글 생성 시간 - ex) 14:39:50
+- url : 글 링크 - ex) https://gall.dcinside.com/board/view/?id=cs_new1&no=4577705&page=1
+- title : 글 제목 - ex) 붕어빵 많이 비싸졋구나
+- nickname : 글 작성자 - ex) ㅇㅇ
+- recommend : 글 추천수 - ex) 76
 
 
-## 2. content 크롤러
+## 2. text 크롤러
+
+- community : 커뮤니티 이름 - ex) dcinside
+- gall_id : 갤러리의 id. url에 "id="라고 나오는 부분의 값이다 - ex) jusik
+- search_keyword : 검색어 - ex) 기아
+- number : 글 번호 - ex) 4577705
+- date : 글 생성 날짜 - ex) 2023-10-20
+- time : 글 생성 시간 - ex) 14:39:50
+- url : 글 링크 - ex) https://gall.dcinside.com/board/view/?id=cs_new1&no=4577705&page=1
+- title : 글 제목 - ex) 붕어빵 많이 비싸졋구나
+- nickname : 글 작성자 - ex) ㅇㅇ
+- recommend : 글 추천수 - ex) 76
+- is_reply : 댓글이면 1 본문이면 0 - ex) 1
+- text : 텍스트 - ex) ㄹㅇㅋㅋ
+
 ## 3. 크롤링 로그
 
 목적 : 크롤링 로그를 저장하여, 크롤러의 성능을 파악하고 오류를 추적한다
