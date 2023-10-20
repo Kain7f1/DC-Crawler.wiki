@@ -1,6 +1,6 @@
 # 칼럼정리
 
-## 1. url 크롤러 
+## 1. url 크롤러 : crawl_url()
 
 - community : 커뮤니티 이름 - ex) dcinside
 - gall_id : 갤러리의 id. url에 "id="라고 나오는 부분의 값이다 - ex) jusik
@@ -14,7 +14,7 @@
 - recommend : 글 추천수 - ex) 76
 
 
-## 2. text 크롤러
+## 2. text 크롤러 : crawl_text()
 
 - community : 커뮤니티 이름 - ex) dcinside
 - gall_id : 갤러리의 id. url에 "id="라고 나오는 부분의 값이다 - ex) jusik
