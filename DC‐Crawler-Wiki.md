@@ -36,7 +36,7 @@
 - crawler_type : 크롤러의 종류 - ex) url_crawler
 - community : 커뮤니티 이름 - ex) dcinside
 - gall_id : 갤러리의 id. url에 "id="라고 나오는 부분의 값이다 - ex) jusik
-- gall_name : 갤러리 이름 - ex) 실전주식투자
+- gall_name : 갤러리 이름 - ex) 실전주식투자갤러리
 - gall_url : 갤러리 url - ex) https://gall.dcinside.com/mgallery/board/lists?id=jusik
 - search_keyword : 검색어 - ex) 기아
 - blacklist : 블랙리스트. 제목/본문에 블랙리스트에 포함된 단어가 있으면, 정보를 수집하지 않음 - ex) 얘기아님, 사기아님
