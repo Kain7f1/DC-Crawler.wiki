@@ -46,7 +46,6 @@
 - crawling_duration : 크롤링에 걸린 시간 (초) - ex) 42451
 - count : 수집한 url/content의 수 - ex) 59434
 - black_count : 블랙리스트로 걸러진 url/content의 수 - ex) 432
-- white_count : 화이트리스트로 수집된 url/content의 수 - ex) 15
 - error_count : 에러 발생한 횟수 - ex) 0
 
 ## 4. 에러 로그
