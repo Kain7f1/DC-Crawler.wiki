@@ -6,8 +6,8 @@
 - gall_id : 갤러리의 id. url에 "id="라고 나오는 부분의 값이다 - ex) jusik
 - search_keyword : 검색어 - ex) 기아
 - number : 글 번호 - ex) 4577705
-- date : 글 생성 날짜 - ex) 2023-10-20
-- time : 글 생성 시간 - ex) 14:39:50
+- date_created : 글 생성 날짜 - ex) 2023-10-20
+- time_created : 글 생성 시간 - ex) 14:39:50
 - url : 글 링크 - ex) https://gall.dcinside.com/board/view/?id=cs_new1&no=4577705&page=1
 - title : 글 제목 - ex) 붕어빵 많이 비싸졋구나
 - author : 글 작성자 - ex) ㅇㅇ
