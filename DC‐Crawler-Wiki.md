@@ -57,7 +57,7 @@
 - community : 커뮤니티 이름 - ex) dcinside
 - gall_name : 갤러리 이름 - ex) 실전주식투자
 - search_keyword : 검색어 - ex) 기아
-- error_log : traceback.format_exc()를 이용하여 오류 정보를 저장한다 - ex) Traceback (most recent call last):
+- error_info : traceback.format_exc()를 이용하여 오류 정보를 저장한다 - ex) Traceback (most recent call last):
   File "C:\Users\Administrator\PycharmProjects\DC-Crawler\test_hash.py", line 4, in problematic_function
     return 1 / 0  
            ~~^~~
