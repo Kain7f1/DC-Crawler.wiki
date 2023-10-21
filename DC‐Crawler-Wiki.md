@@ -39,8 +39,8 @@
 - gall_name : 갤러리 이름 - ex) 실전주식투자
 - gall_url : 갤러리 url - ex) https://gall.dcinside.com/mgallery/board/lists?id=jusik
 - search_keyword : 검색어 - ex) 기아
-- black_list : 블랙리스트. 제목/본문에 블랙리스트에 포함된 단어가 있으면, 정보를 수집하지 않음 - ex) 얘기아님, 사기아님
-- white_list : 화이트리스트. 블랙리스트에 해당될 때, 제목/본문에 화이트리스트에 포함된 단어가 있으면, 정보를 수집함 - ex) 기아차, 기아자동차, 현대
+- blacklist : 블랙리스트. 제목/본문에 블랙리스트에 포함된 단어가 있으면, 정보를 수집하지 않음 - ex) 얘기아님, 사기아님
+- whitelist : 화이트리스트. 블랙리스트에 해당될 때, 제목/본문에 화이트리스트에 포함된 단어가 있으면, 정보를 수집함 - ex) 기아차, 기아자동차, 현대
 - crawling_start_time : 크롤링을 시작한 날짜/시각 - ex) 2023-10-20 14:39:50
 - crawling_end_time : 크롤링이 끝난 날짜/시각 - ex) 2023-10-21 02:27:21
 - crawling_duration : 크롤링에 걸린 시간 (초) - ex) 42451
@@ -57,5 +57,7 @@
 - community : 커뮤니티 이름 - ex) dcinside
 - gall_name : 갤러리 이름 - ex) 실전주식투자
 - search_keyword : 검색어 - ex) 기아
-- error_location : 에러가 발생한 지점 - ex) step2_댓글크롤링
-- error_message : 에러메세지 - ex) AttributeError: 'NoneType' object has no attribute 'some_attribute'  
+- error_log : traceback.format_exc()를 이용하여 오류 정보를 저장한다 - ex) Traceback (most recent call last):
+  File "C:\Users\Administrator\PycharmProjects\DC-Crawler\test_hash.py", line 4, in problematic_function
+    return 1 / 0  
+           ~~^~~
